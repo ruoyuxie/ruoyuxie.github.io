@@ -27,6 +27,17 @@ footer .visitor-stats { color: inherit; }
 .english-name { white-space: nowrap; }
 .hero h1 .cn-img { height: 60px; margin-left: 0; }
 .hero .role { margin-bottom: 6px; }
+.intro-points {
+  margin: 22px 0 0;
+  padding-left: 22px;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.intro-points li { padding-left: 3px; margin-bottom: 10px; }
+.intro-points li:last-child { margin-bottom: 0; }
+.intro-points li::marker { color: var(--accent); }
+.intro-points strong { font-weight: 600; }
+.intro-detail { color: #555; font-size: 15.5px; }
 .hero .photo a { position: relative; display: block; }
 .hero .photo .portrait { width: 320px; height: 320px; border-radius: 50%; }
 .hero .photo .portrait-canvas { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; pointer-events: none; }
@@ -113,6 +124,21 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 .paper-extra { margin-top: 14px; font-size: 15px; line-height: 1.6; }
 .paper-extra[hidden] { display: none; }
 .paper-citation { padding: 14px; border: 1px solid #e2e7ec; border-radius: 4px; background: #f5f7f9; }
+.citation-actions { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-bottom: 6px; }
+.citation-actions [role="status"] { color: var(--accent); font-size: 14px; }
+.citation-actions button {
+  padding: 3px 10px;
+  border: 1px solid #c6d1db;
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--accent);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.citation-actions button:hover { color: var(--link-hover); border-color: currentColor; }
+.citation-actions button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .paper-citation pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 .paper-citation code { font: 12.5px/1.6 "SF Mono", Menlo, Consolas, monospace; }
 @media (min-width: 601px) and (max-width: 860px) {
